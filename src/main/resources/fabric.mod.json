@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "girlslime",
+  "version": "1.0.0",
+  "name": "Girl Slime",
+  "description": "Adds a cute pink Girl Slime gel item.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.girlslime.GirlslimeMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
